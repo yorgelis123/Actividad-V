@@ -1,0 +1,37 @@
+Van a desarrollar la estructura html fundamental
+para una Landing page.
+Sin lógica (backend) ni css, tampoco js, solo etiquetas de html, aplicando (las que
+sean necesarias):
+HTML5.
+Section
+Div
+Main
+Body
+Nav
+Navbar
+Footer
+Header
+Sidebar
+Listas
+Links
+Title
+h1
+H2
+H3
+H4
+p
+a
+Images
+Forms
+Figure
+Video
+Select
+Button
+Input
+Configuración del idioma en español.
+Subir un carrusel de imágenes.
+La información. Que se coloca en la estructura indispensable (obligatorio): Main,
+navigation, header, footer y sidebar
+Lo van a subir al repositorio.
+Pueden agregarle botones para redireccionar y crear un login y un formulario de
+registro.
